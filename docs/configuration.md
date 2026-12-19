@@ -89,8 +89,9 @@ Under `[ui]`:
 - `hud_style`: `"pill"`, `"companion"`, `"tray_only"`
 - `hud_anchor`: `"top_left"`, `"top_right"`, `"middle_left"`, `"middle_right"`, `"bottom_left"`, `"bottom_right"`
 - `hud_scale`: `0.5` to `3.0`
+- `capture_exclusion`: `true` (default) or `false` to disable Windows capture exclusion (`WDA_EXCLUDEFROMCAPTURE`) so the HUD and annotations remain visible in remote desktop viewers such as Splashtop (DeskDive falls back to temporarily hiding the HUD during its own captures)
 
-These preferences can be changed persistently in `deskdive ui` (`4 System`) or by editing `deskdive.toml`, and temporarily overridden per command via `--locale`, `--hud-style`, `--hud-anchor`, `--hud-scale`, and `--skin`.
+These preferences can be changed persistently in `deskdive ui` (`4 System`) or by editing `deskdive.toml`, and temporarily overridden per command via `--locale`, `--hud-style`, `--hud-anchor`, `--hud-scale`, `--skin`, and `--no-capture-exclusion`.
 
 ## Upgrading from v0.3
 
